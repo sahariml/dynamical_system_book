@@ -1,1 +1,1 @@
-#Code for my book in Dynamical systems
+#Systèmes dynamiques discrets Code
